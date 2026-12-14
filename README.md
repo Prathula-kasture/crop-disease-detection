@@ -40,6 +40,12 @@ crop-disease-detection/
 ```
 
 *Note: The trained model is hosted separately because it exceeds GitHub's regular file upload limit.*
+**Download the trained model:** [crop_disease_model.h5 (128 MB)](https://github.com/Prathula-kasture/crop-disease-detection/releases/download/v1.0.0/crop_disease_model.h5)
+
+Download the model and place it in the same folder as `cropD_app.py` before running the application.
+
+**Note:** This is an educational project. Model predictions are experimental and should not be treated as confirmed diagnoses.
+
 
 ## ⚙️ Installation and Setup
 
