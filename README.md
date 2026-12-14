@@ -34,9 +34,11 @@ The application also displays experimental treatment suggestions for different b
 crop-disease-detection/
 │
 ├── cropD_app.py
-├── crop_disease_model.h5
 ├── requirements.txt
-└── README.md
+├── README.md
+├── healthy-prediction.png
+├── disease-detection.png
+└── .gitignore
 ```
 
 *Note: The trained model is hosted separately because it exceeds GitHub's regular file upload limit.*
