@@ -67,6 +67,14 @@ python cropD_app.py
 
 This is an educational project developed for learning and demonstration purposes. Predictions and treatment suggestions are experimental and should not replace professional agricultural advice.
 
+## 📸 Application Screenshots
+
+### Healthy Leaf Prediction
+![Healthy Prediction](healthy-prediction.png)
+
+### Disease Detection
+![Disease Detection](disease-detection.png)
+
 ## 👩‍💻 Developed By
 
 **Prathula Kasture**
